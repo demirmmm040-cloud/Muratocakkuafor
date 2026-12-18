@@ -1,0 +1,6 @@
+{
+  "name": "Murat Ocak Hair Palace",
+  "description": "Gaziantep Murat Ocak Hair Palace. Ombre, sombre, brushlight, profesyonel saç renklendirme, saç tasarımı ve kaynak uygulamalarında uzman kuaför salonu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
