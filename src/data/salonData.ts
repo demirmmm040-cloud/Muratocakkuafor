@@ -92,11 +92,11 @@ export const SALON_REELS: SalonReelItem[] = [
   {
     id: 'reel-3',
     index: '03',
-    title: 'Doğal Balyaj & Yüz Aydınlatma Tasarımı',
-    subtitle: 'Sıcak karamel ve bal tonlarında hacimli dalga ve ön ışık uygulaması.',
+    title: 'Özel Brushlight & Sarı Saç Dönüşümü',
+    subtitle: 'Murat Ocak dokunuşuyla boyutlu sarı yansımalar ve hacimli dalgalar.',
     category: 'Saç Tasarımı',
     videoUrl:
-      '/assets/aistudio/_sa___kuaf_r__sa_modelleri__sa_renkleri_____lt_l_sa__balyaj_blondesa__g_zellik_trend_moda_stil_r_98256894.mp4',
+      '/assets/aistudio/G_zel_bir_de_i_im___..._muratocakhairpalace__muratocakhairpalace__muratocakhairpalace__muratocak_1e562dd6.mp4',
   },
 ];
 
